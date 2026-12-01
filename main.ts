@@ -2,7 +2,7 @@ import { mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "This week the stars align for your Friday deploy, until the 3 a.m. page about a change you never made wakes you.";
+  "This week the stars favour your Friday deploy, until the 3 a.m. page about a commit you never pushed wakes you.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
